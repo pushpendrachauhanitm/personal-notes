@@ -1,2 +1,2 @@
 # personal-notes
-MERN - Personal Notes
+Personal Notes - Backend
